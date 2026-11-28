@@ -113,17 +113,6 @@
     ]
   },
   {
-    "id": "n-2026-11-19-1b7x89g",
-    "date": "2026-11-19",
-    "title": "From Emergency Services to Global Supply Chains, SAP supports ANZ Organisations To Deliver Measurable Business Transformation",
-    "source": "SAP News Center",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90d0hkblowRjF6Z0duMGdGX2k3ZzlHVjhnc1JDNHpSNW5UbEVkaXc0VXJlR09KUmU2ckdycXhObl96TjQ4dXB0V211Qks4ektycTR6RGRjekRJRVk?oc=5",
-    "summary": "From Emergency Services to Global Supply Chains, SAP supports ANZ Organisations To Deliver Measurable Business Transformation SAP News Center",
-    "tags": [
-      "industry"
-    ]
-  },
-  {
     "id": "n-2026-11-18-1hgtnq9",
     "date": "2026-11-18",
     "title": "ketteQ Launches AI Capability for Supply Chain Planning",
@@ -337,6 +326,18 @@
     "source": "Food & Beverage Outlook",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUzNMRzJuVHVUQ1N1SU1RS3BteVlHY3R1UVBmcmxsdXpiWU5YSm9fek41MGlfX0FzT1FRcTBpT1FNVHl2WExiNFB5QlVYVnNJUmRMcGZYWVhPLTZvZGg5eEhzNFFUTGNrMEtGbXhocHBrSjFza25TMWVWT0JjZDNxLUdVWE9ldGpaTlVsYmZxLW9aa082b0lUY3lZRHdTdmlod0pkemFxR2NKRllvZEhLQVk4Nk02X2YzVHJHV1psRGFfZTlTLWN3?oc=5",
     "summary": "Blue Yonder: AI Could Transform Food and Beverage Production Planning Food & Beverage Outlook",
+    "tags": [
+      "competitor:blue-yonder",
+      "agentic-ai"
+    ]
+  },
+  {
+    "id": "n-2026-11-06-h3nkch",
+    "date": "2026-11-06",
+    "title": "Blue Yonder launches AI-native order management tool",
+    "source": "ecommercenews.com.au",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR0hBTy1NMTlKUENodHhKQ21xTldHa1VDd1VoVEYwOXFkYmRmTWxCVGJ0azI4aTEzdDR5YWNqdTN0SzRaQjBFbkdLV0dKVTZEcThXSUlYT3paYmJYMmQxNFl6clFoUmJ3bmpQdFdIX1lmdGxIbGkzQmhuVmFjM2lJbGxDNFh6V2JzLXFycUtQVjY?oc=5",
+    "summary": "Blue Yonder launches AI-native order management tool ecommercenews.com.au",
     "tags": [
       "competitor:blue-yonder",
       "agentic-ai"
