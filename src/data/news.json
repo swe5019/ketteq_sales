@@ -67,6 +67,17 @@
     ]
   },
   {
+    "id": "n-2026-11-26-az1p37",
+    "date": "2026-11-26",
+    "title": "Don’t be an FDE snowflake, says Kinaxis’s Chief of Agentic Solutions",
+    "source": "Diginomica",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xc3ZzNHVnNlQxVE16SmtkaXNYUEt6NEFVUXI0bjJVTERrbDZPcTI4V2Z0Y0NMX3lxTkFrU3MzU0JIN0dtYTlVdEgzYlpsYjg4cVdIRU00ZHppN1djdWJhSFg5TTFENExWeXlxbVZ5VjYyYlRJSjhxYm9HNA?oc=5",
+    "summary": "Don’t be an FDE snowflake, says Kinaxis’s Chief of Agentic Solutions Diginomica",
+    "tags": [
+      "competitor:kinaxis"
+    ]
+  },
+  {
     "id": "n-2026-11-25-14h23hz",
     "date": "2026-11-25",
     "title": "Kinaxis CFO Maps Three Growth Paths as AI and Orchestration Opportunities Emerge",
@@ -131,17 +142,6 @@
     "summary": "21 Supply Chain Technology Companies to Know Built In",
     "tags": [
       "industry"
-    ]
-  },
-  {
-    "id": "n-2026-11-19-smszxk",
-    "date": "2026-11-19",
-    "title": "Agentic AI in Supply Chains: The High Cost of Getting Decisions Wrong",
-    "source": "CIOL",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORzd0WHZtbnBMTm1NUDZNbS1QaThfbzVyY3hjZ0ZWcEFvTXQwNmlBcXFCeUhOTENIdFloSjdhYVlKeW1zWEJITDNXUEEtcDJ5OEtqMDN1SFhzZzlURnVJNkpDZlM3NFJGVHNnZ1hNUGJ5VWlCc21OZHBlNTlDYmdaUE1EcEtxUdIBhgFBVV95cUxORzd0WHZtbnBMTm1NUDZNbS1QaThfbzVyY3hjZ0ZWcEFvTXQwNmlBcXFCeUhOTENIdFloSjdhYVlKeW1zWEJITDNXUEEtcDJ5OEtqMDN1SFhzZzlURnVJNkpDZlM3NFJGVHNnZ1hNUGJ5VWlCc21OZHBlNTlDYmdaUE1EcEtxUQ?oc=5",
-    "summary": "Agentic AI in Supply Chains: The High Cost of Getting Decisions Wrong CIOL",
-    "tags": [
-      "agentic-ai"
     ]
   },
   {
@@ -282,17 +282,6 @@
     ]
   },
   {
-    "id": "n-2026-11-11-b7utqh",
-    "date": "2026-11-11",
-    "title": "OBI Group taps Blue Yonder technology to unify demand planning and replenishment across European stores",
-    "source": "Retail Technology Innovation Hub",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUERsQ0syNEt5WHJoMF9TaXhJQXg2c1p0Nml1cUFaYnBjV3RLa3owRngzdUNxZlpfQU4wVmE0anY2QVRMR1NMaW5NRXhqcTdrU2RhdWdXNWxCMmtjdWwwc3Y5NlVoTG9WaUNuclFfMDUzeGJQbm9uN1NtR2ctRVBUeG1Yazc2TU1MNWtQUDJyMk1QUFRBRGlTc0JhT0lJUi0tMWN2N2xRcGUyVmFHaDd2M1BLaFZSUXdrcXZkZEFWYmw2TGcyVUhfeldIN0t6c1M4TG5laEI1NmtyU2lReVI5ZlA2QUlpV2ZUR3Jj?oc=5",
-    "summary": "OBI Group taps Blue Yonder technology to unify demand planning and replenishment across European stores Retail Technology Innovation Hub",
-    "tags": [
-      "competitor:blue-yonder"
-    ]
-  },
-  {
     "id": "n-2026-11-10-ppo70q",
     "date": "2026-11-10",
     "title": "The AI aftershocks shaking Supply Chains",
@@ -335,6 +324,18 @@
     "summary": "What Kinaxis (KXS) Said on Its Q3 Earnings Call TradingView",
     "tags": [
       "competitor:kinaxis"
+    ]
+  },
+  {
+    "id": "n-2026-11-06-ri4ww2",
+    "date": "2026-11-06",
+    "title": "Blue Yonder Release 2026.3 Introduces New AI-Driven Supply Chain Capabilities",
+    "source": "Logistics Viewpoints",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaEpBOE5vcVVpQmoxYzJjcElPUC1McldQcDQxUDJvYW9qdk5pWkx3Tl80LUNUOUM5OWluNHB2VW9Ud0ZOdnA1aHNjZ0IwdzJTVWRTUkdEV0ljOVg2R0ZsUkJVN0hzSWNPbjJTaUQ2OFNSMFljR1IzVkdCSGF4RVp5Yy1CTUhDRHhjZ3JQVlNIcTYzM3BqbVlES2MwRDdrQWFURWVYVnZCcmpkaGxMVG4zdmRfaGM1Sl9YN0RMMlBR?oc=5",
+    "summary": "Blue Yonder Release 2026.3 Introduces New AI-Driven Supply Chain Capabilities Logistics Viewpoints",
+    "tags": [
+      "competitor:blue-yonder",
+      "agentic-ai"
     ]
   }
 ]
