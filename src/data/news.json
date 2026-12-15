@@ -34,15 +34,14 @@
     ]
   },
   {
-    "id": "n-2026-12-14-kjtd91",
+    "id": "n-2026-12-14-1owhblo",
     "date": "2026-12-14",
-    "title": "S&P/TSX Composite Watch: Kinaxis — Supply-Chain AI Faces a Growth Test (TSX:KXS)",
-    "source": "kalkine.ca",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTEFpOWRBZHlMZUwtMlozcTY5bHVTQ0JhUEUxR1k3RDFWTU9qbVhtZGVsbTIwOFhRREV5WEJMSlg4RFlEZUFKOUZ1RmJSOF9lRElWMHB2eTZQbTAzZEtRMVdTeTZ2UUhvbnYzcDNrRjNYMDkzOExXbFRVRnMyZWJzZ0xneVJBUXpYU3lnYjdVNUpVWV9BREU5TG5ZQllzQmh2ZXlyMHAtWjFRTE0?oc=5",
-    "summary": "S&P/TSX Composite Watch: Kinaxis — Supply-Chain AI Faces a Growth Test (TSX:KXS) kalkine.ca",
+    "title": "Panasonic scraps planned listing by US supply chain unit Blue Yonder",
+    "source": "Nikkei Asia",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeTB1d09ZZm50YU1rTWdHM3F1Z0pWeTdEVU9CMG44RUpMWEJXOVlnZ3ZUQ0s4V2d5bXpjZTRMbmx6RXlrelRMUUxtTHM5d0l3Z2hvUGxkY016YUxBa0xxNVl2ZWs2d3BkVWpWUUdJY3pRbWkyUHE4Ti1abm5IQ3pBX0NhSVBFZ0xXYWJ6UXB0OTh4QW1NLWhXUkFfYmZwUHF0Z296TnE1eXhoN1hMU1FZYzlZVQ?oc=5",
+    "summary": "Panasonic scraps planned listing by US supply chain unit Blue Yonder Nikkei Asia",
     "tags": [
-      "competitor:kinaxis",
-      "agentic-ai"
+      "competitor:blue-yonder"
     ]
   },
   {
@@ -54,6 +53,18 @@
     "summary": "Panasonic Holdings Scraps Blue Yonder IPO Plan, Shifts to In-Group Growth Through AI Integration BigGo Finance",
     "tags": [
       "competitor:blue-yonder",
+      "agentic-ai"
+    ]
+  },
+  {
+    "id": "n-2026-12-14-kjtd91",
+    "date": "2026-12-14",
+    "title": "S&P/TSX Composite Watch: Kinaxis — Supply-Chain AI Faces a Growth Test (TSX:KXS)",
+    "source": "kalkine.ca",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTEFpOWRBZHlMZUwtMlozcTY5bHVTQ0JhUEUxR1k3RDFWTU9qbVhtZGVsbTIwOFhRREV5WEJMSlg4RFlEZUFKOUZ1RmJSOF9lRElWMHB2eTZQbTAzZEtRMVdTeTZ2UUhvbnYzcDNrRjNYMDkzOExXbFRVRnMyZWJzZ0xneVJBUXpYU3lnYjdVNUpVWV9BREU5TG5ZQllzQmh2ZXlyMHAtWjFRTE0?oc=5",
+    "summary": "S&P/TSX Composite Watch: Kinaxis — Supply-Chain AI Faces a Growth Test (TSX:KXS) kalkine.ca",
+    "tags": [
+      "competitor:kinaxis",
       "agentic-ai"
     ]
   },
@@ -80,18 +91,6 @@
       "competitor:kinaxis",
       "agentic-ai",
       "funding"
-    ]
-  },
-  {
-    "id": "n-2026-12-09-1z0bpvd",
-    "date": "2026-12-09",
-    "title": "Kinaxis (TSX:KXS) Builds AI-Driven Supply Chain Planning Tools",
-    "source": "Kalkine Media",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm8zSWhaQmtfRUJudmJ6el8zek5xRnA5VENWZmRzdFJnU01rVmJoUkF3OEMzQXRzbkRHLTl4MDEyZXdfcGs5WmJ3RDFqRG9fSDFWd1VRQzlkLUhFbnlxM2xQaXlRTFVCenR3UlRwbFV1NWRyMld0UHNJV2JGb0hneUhnVE9SYUpXVG0wYnR3TUlRNHZjZzlUcFRXSnlDVmdZdXdTMVpUd2Q3cjRFSWs0cWZqMy1yYnR4TFE?oc=5",
-    "summary": "Kinaxis (TSX:KXS) Builds AI-Driven Supply Chain Planning Tools Kalkine Media",
-    "tags": [
-      "competitor:kinaxis",
-      "agentic-ai"
     ]
   },
   {
@@ -297,6 +296,17 @@
     ]
   },
   {
+    "id": "n-2026-11-18-1tuwqn0",
+    "date": "2026-11-18",
+    "title": "Blue Yonder Announces New Leadership",
+    "source": "Business Wire",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYkJVN1RkZlE3enZkYTZ2aUJzbjBBUGZmVTRLcHZfUER2MTVrSWxvam9ocEl0SVc4S1pQeWQ2UkRBd25SXzQ3NUZLZFlOMTRTVkJ0LVA2cWNpeFFGczVIUjNzVHExQW9oSU9RcV9sQXdjMlFpaE9RcjhObm44VmdtbjVGc1JQaDBMb3QzcFVPZ2FQTFVoTEVhcA?oc=5",
+    "summary": "Blue Yonder Announces New Leadership Business Wire",
+    "tags": [
+      "competitor:blue-yonder"
+    ]
+  },
+  {
     "id": "n-2026-11-17-uoyw8r",
     "date": "2026-11-17",
     "title": "Advancing Supply Chain Planning: SAP Named a Leader in Multiple 2026 IDC MarketScape Assessments",
@@ -320,23 +330,12 @@
     ]
   },
   {
-    "id": "n-2026-11-13-rd3pr9",
-    "date": "2026-11-13",
-    "title": "Kinaxis Named a Leader in Five 2026 IDC MarketScapes for Worldwide Supply Chain Planning",
-    "source": "Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVNpbl9YTEhYeXRuM1JRVjBrelUwU3RiRTZjWlRYOUVCRlF6VENyZXNFUW42YUZkMkxGTTFOeUpUNU9Xb1RQV1VRMDgteXRyZkhGMUUxcVRibnFRM09feFhieFVfb1pqd0w0a0p3aWhULVlzbktLRzhnYVRfT3ZHMUJIVUxFbm15TnFsaTFSNHF2aFdCQlE?oc=5",
-    "summary": "Kinaxis Named a Leader in Five 2026 IDC MarketScapes for Worldwide Supply Chain Planning Yahoo Finance",
-    "tags": [
-      "competitor:kinaxis"
-    ]
-  },
-  {
-    "id": "n-2026-11-13-1too5jj",
-    "date": "2026-11-13",
-    "title": "Blue Yonder Introduces AI-Native Order Management Platform",
-    "source": "Supply & Demand Chain Executive",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVVJSUVl5SUtMTlhXdk85RnVWNDlWYkdKdjhSci1kTk41MnJuRWdlZndYZndBWlN4UDQ1dlhYS0NGd2ZFTjgtY2ZudGpDQXFfTVRYV1BFeTF1ZGl6UWVFN1RBUWFmbGU3a01xRHNsdFRicHJqUHBPTG5Db1kzYUVmSEhWQ0J0UV9TMWIwUkt0Tm5iNWFvSVhMUTVmcVg2YzBPTVAwdkpXTGlQUEIzc0JMQWh2UnloLUJfek1fV2p2MA?oc=5",
-    "summary": "Blue Yonder Introduces AI-Native Order Management Platform Supply & Demand Chain Executive",
+    "id": "n-2026-11-16-xs1dpj",
+    "date": "2026-11-16",
+    "title": "Newsweek Webinar: Blue Yonder CEO on the Future of Supply Chain AI",
+    "source": "Newsweek",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jSU5QM0dNbnpBY3RjOFNsWUM4Z19oNHJVOFJOdzRzMXZ1Q2VvYlJUd1BwUG9VZFJCa3JaNlp2RGIxUEtteUEwNFNhY3gwdlRTcUlRbUNaTE1DRU5LdjJVVWQ3dk5iMVdVUGhSWUI4aVlTUTljTmhweFZNSHBIdw?oc=5",
+    "summary": "Newsweek Webinar: Blue Yonder CEO on the Future of Supply Chain AI Newsweek",
     "tags": [
       "competitor:blue-yonder",
       "agentic-ai"
