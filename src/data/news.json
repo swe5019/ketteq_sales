@@ -11,6 +11,18 @@
     ]
   },
   {
+    "id": "n-2026-12-16-18bgttb",
+    "date": "2026-12-16",
+    "title": "Gartner Ranks Supply Chain Consultancies as AI Lags Promise",
+    "source": "Supply Chain Digital",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNalZIeXdxLUtRSUxGSWpuYm9GWThPX2xkWTBjaktLTlFwZVJTZVBXVXBwdUEtVVFLQXRGTW1YTlc3SWRsZTdzZzdCNG5VTUJxZFc0UFAxdDVPY3d1eldrSmtpUTMwY284Q0xBTnc3a2hkME5Rdnc2amRVVy1hNEpXSnpzQXp4eS1jdm1SdTFrLTVnUDFBZ29FMkgwN29FdHFFRXlGRjVrTnJISEI3ZG4ybmlWT183TlpXUEE?oc=5",
+    "summary": "Gartner Ranks Supply Chain Consultancies as AI Lags Promise Supply Chain Digital",
+    "tags": [
+      "gartner",
+      "agentic-ai"
+    ]
+  },
+  {
     "id": "n-2026-12-15-16fna64",
     "date": "2026-12-15",
     "title": "Kinaxis Inc. (TSX:KXS) Builds Supply Chain Planning Software for Global Manufacturers",
@@ -74,18 +86,6 @@
     "source": "kalkine.ca",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTEFpOWRBZHlMZUwtMlozcTY5bHVTQ0JhUEUxR1k3RDFWTU9qbVhtZGVsbTIwOFhRREV5WEJMSlg4RFlEZUFKOUZ1RmJSOF9lRElWMHB2eTZQbTAzZEtRMVdTeTZ2UUhvbnYzcDNrRjNYMDkzOExXbFRVRnMyZWJzZ0xneVJBUXpYU3lnYjdVNUpVWV9BREU5TG5ZQllzQmh2ZXlyMHAtWjFRTE0?oc=5",
     "summary": "S&P/TSX Composite Watch: Kinaxis — Supply-Chain AI Faces a Growth Test (TSX:KXS) kalkine.ca",
-    "tags": [
-      "competitor:kinaxis",
-      "agentic-ai"
-    ]
-  },
-  {
-    "id": "n-2026-12-14-1xet5i6",
-    "date": "2026-12-14",
-    "title": "TSX:KXS – Kinaxis Inc. Advances AI-Driven Supply Chain Orchestration",
-    "source": "Kalkine Media",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUt3T01PN1VEM2E4UmFRMWRDZ3B5M1IxMVhnX3RZWnVldGFtS2JoWE5UeFJBa0d4YjMyWlJBVjBGZW1Neno2cDlCR05fekhLYy1uUHJtblZRZVRYM1RqNXJVcjdHX1lPT0V2Nmx5UmkzZWVHZmVrTVhqTzFER3YxSmV6TUpNNk92NHdscVAwWGZja0VpcDV4OVFpWVkwTXZ2UmV0VlpfUVZSN21vY1pnOHBfZjVNaU44TlFZOXlGMno?oc=5",
-    "summary": "TSX:KXS – Kinaxis Inc. Advances AI-Driven Supply Chain Orchestration Kalkine Media",
     "tags": [
       "competitor:kinaxis",
       "agentic-ai"
@@ -329,14 +329,14 @@
     ]
   },
   {
-    "id": "n-2026-11-13-rd3pr9",
-    "date": "2026-11-13",
-    "title": "Kinaxis Named a Leader in Five 2026 IDC MarketScapes for Worldwide Supply Chain Planning",
-    "source": "Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVNpbl9YTEhYeXRuM1JRVjBrelUwU3RiRTZjWlRYOUVCRlF6VENyZXNFUW42YUZkMkxGTTFOeUpUNU9Xb1RQV1VRMDgteXRyZkhGMUUxcVRibnFRM09feFhieFVfb1pqd0w0a0p3aWhULVlzbktLRzhnYVRfT3ZHMUJIVUxFbm15TnFsaTFSNHF2aFdCQlE?oc=5",
-    "summary": "Kinaxis Named a Leader in Five 2026 IDC MarketScapes for Worldwide Supply Chain Planning Yahoo Finance",
+    "id": "n-2026-11-16-1l3hi6t",
+    "date": "2026-11-16",
+    "title": "Gartner Magic Quadrant for CRM Customer Engagement Center (CEC) 2026",
+    "source": "CX Today",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb1lCYkdzbWR2Y3dMTFhQWGY4cHIzTHlfR3ljWUR2NmxMZnVVVXY1UVVFNlB2ZEVEX2ozZnh6VTBiX0ZkV2FhR0NTbnViTnJvSzlCa1NBNXFOdmIya0tRRng3MWg5aklpdmFuTUZGcmxMSXlueXU1cUc1LUxKaEo3cERUbzhBcWtSb0dCejRrTQ?oc=5",
+    "summary": "Gartner Magic Quadrant for CRM Customer Engagement Center (CEC) 2026 CX Today",
     "tags": [
-      "competitor:kinaxis"
+      "gartner"
     ]
   }
 ]
