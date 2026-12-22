@@ -1,11 +1,11 @@
 [
   {
-    "id": "n-2026-12-21-1s60f28",
-    "date": "2026-12-21",
+    "id": "n-2026-12-18-1s60f28",
+    "date": "2026-12-18",
     "title": "Mind the Gap: Kinaxis Bets on Closing the Signal-to-Action Lag",
-    "source": "ARC Advisory",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEZDT0xuWWp1WGJoVGlOV0JrS1lKcXUwdDRHLWI3NDMtWlgtYTdQNWlvRmpMSUJCVHUzLVVoaDdHOVpvX3M1TkcyT2k3aUVvZXN3ZFQ5Qnd1SGs0eTFQOEdRZjlqWTJtV1JERWZhSUlBdkctTHpJY1g3RHFGQWxtaA?oc=5",
-    "summary": "Mind the Gap: Kinaxis Bets on Closing the Signal-to-Action Lag ARC Advisory",
+    "source": "Logistics Viewpoints",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbGVScHN4YTEtbnBQNG5rTlhKSDRjazd2bTkyYnRBOXA2ZGE0dXhUNzV0aWZsVkEyZWV5bTcwMjlYdkVGNVh3emc0WkpfbFBUa0xzdUVUQUZ2cnVYU0FkVERHakEwLXZWY2dJUzV5MmRjTlFhT1k4dWlWRFE5eHlYN0pnVHN5NER2bldTWk9EOEk5RHRNdXJ1a0lVSkhEbXM3MDJVRXFlNEU?oc=5",
+    "summary": "Mind the Gap: Kinaxis Bets on Closing the Signal-to-Action Lag Logistics Viewpoints",
     "tags": [
       "competitor:kinaxis"
     ]
@@ -20,17 +20,6 @@
     "tags": [
       "gartner",
       "agentic-ai"
-    ]
-  },
-  {
-    "id": "n-2026-12-15-16fna64",
-    "date": "2026-12-15",
-    "title": "Kinaxis Inc. (TSX:KXS) Builds Supply Chain Planning Software for Global Manufacturers",
-    "source": "Kalkine Media",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOckR1Wi1ZdUtsNmlqSXRjcGhJYWRsa0tHMkZjdndRYWpSUFdiaGZEV2p2ZzZvR3RRQXFWMVBxY0UzRlNmYm1adHY4SDFPOWNfNmIxV2dBUUtxZk9RUkpBMzhYM040anhYMXVDV2tXRExEY0c2VElPZF84amF4RDJfR3JMQzVYeUcyQWNhbDNybUVMellQWV9pMmNCOWZHZHJUZlNzWXByWjBqYVA1NTFIUzdiNTdNZEVFZWlnLVczUk5LaG5aM2FVV1dRaE1qSy15andjd0VQQQ?oc=5",
-    "summary": "Kinaxis Inc. (TSX:KXS) Builds Supply Chain Planning Software for Global Manufacturers Kalkine Media",
-    "tags": [
-      "competitor:kinaxis"
     ]
   },
   {
@@ -102,6 +91,18 @@
     ]
   },
   {
+    "id": "n-2026-12-08-5gxjqq",
+    "date": "2026-12-08",
+    "title": "O9 Solutions: Securing Procurement’s AI-Driven Future",
+    "source": "Procurement Magazine",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOajJRMG1zNHUtYktSY3UyT1J5X0xiYVBtcW9RazhKY1BKa0NHc0t2T3RjdE1MeVo1akRTS0pSekg4X1VZTEptNmt0WG9xN1BMNFNTU2ZaVlVUS1JOMzhPcW5zMXhvbXluZUVVWlYwNmM1bWM2eFJ2NXkzYlIzVmxBQ25zWk9UQzh2V1ctRg?oc=5",
+    "summary": "O9 Solutions: Securing Procurement’s AI-Driven Future Procurement Magazine",
+    "tags": [
+      "competitor:o9-solutions",
+      "agentic-ai"
+    ]
+  },
+  {
     "id": "n-2026-12-07-a1fg4r",
     "date": "2026-12-07",
     "title": "Kinaxis: How Concurrent Planning Is Replacing Monthly S&OP",
@@ -121,6 +122,17 @@
     "summary": "The AI Data Center Boom Has a Supply Chain Problem Nobody Can Afford to Ignore Logistics Viewpoints",
     "tags": [
       "agentic-ai"
+    ]
+  },
+  {
+    "id": "n-2026-12-06-zrx5d0",
+    "date": "2026-12-06",
+    "title": "Manhattan Associates Named a Leader in Gartner Magic Quadrant for Distributed Order Management",
+    "source": "iTWire",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV1FXWTd5ZXZkNXNoYjNaSHlfYm9TdkhobW4wdzFndDZpUnE3UjFmSnVTMkFzNU5CMkNxYWsxaWp3UmpXVUx1WG9PSDAyWkJ0TW5zMWU4ZWRsRXlhR09JMkNCRURqRldQbVROeDhLNE43emx1QzFUSFZHa1lmc2dsa3FTbHdmWEtoZmxRcHNyZEdwUHJZcElac0xyTE5jczF1NmdqRjJ5Uzl0eWN0VENRM3pFYXkyUy1yVVlOM2ZpNTRENEFLdmVKbk5rUlBmX0M5UG83YzZkMWE?oc=5",
+    "summary": "Manhattan Associates Named a Leader in Gartner Magic Quadrant for Distributed Order Management iTWire",
+    "tags": [
+      "gartner"
     ]
   },
   {
@@ -323,18 +335,6 @@
     "summary": "Advancing Supply Chain Planning: SAP Named a Leader in Multiple 2026 IDC MarketScape Assessments SAP News Center",
     "tags": [
       "industry"
-    ]
-  },
-  {
-    "id": "n-2026-11-16-wpm6zn",
-    "date": "2026-11-16",
-    "title": "o9 Recognized as \"a Customers’ Choice\" Provider in the 2026 Gartner® Peer Insights™ Voice of the Customer for Supply Chain Planning Solutions",
-    "source": "Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWXlseXZBWWRsR1hYUWttMFRCZDU5S0tScVo4R1hDanBPYVA3TzNJRk4yMHlRTnhLMjU4YTFkbWRQSXNRLTRzcFF5Qlh6Z01QRWlxWjRTT0t5X0J2YmVxN2piYXE3aHotSHRwd1VOSDZlWFNwWHUyd1J2UHZLMEJrTDRpeG16RDVnR3dEdVpFQ1d4X1hGbzJEX1ZNRlRLbmQ3MG5HQnF3?oc=5",
-    "summary": "o9 Recognized as \"a Customers’ Choice\" Provider in the 2026 Gartner® Peer Insights™ Voice of the Customer for Supply Chain Planning Solutions Yahoo Finance",
-    "tags": [
-      "competitor:o9-solutions",
-      "gartner"
     ]
   }
 ]
