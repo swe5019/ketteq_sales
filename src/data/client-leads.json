@@ -93,9 +93,9 @@
     "competitorId": "blue-yonder",
     "competitorName": "Blue Yonder Luminate Planning",
     "title": "Viva Energy selects Blue Yonder for OTR's AI retail overhaul",
-    "source": "Australia",
+    "source": "ecommercenews.com.au",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ1d6V3pBSkRPUWRiOGEwWk95LVdqeXZ2MGRieElMRTluSEwtMC1USzFHTnV4U1dTbEJqM0d0ZExtMEJONUR4OElYOE5uMi1ORmM2ZVhjeG5XRW1RNEZIZ0pubjJtZktfakNadTFib3lxT3U2LW9ORzRNVlF6bW9iRENHN2x3bnB2ekdDS1o4T3REemx6dVJ3b25vcw?oc=5",
-    "summary": "Viva Energy selects Blue Yonder for OTR's AI retail overhaul Australia",
+    "summary": "Viva Energy selects Blue Yonder for OTR's AI retail overhaul ecommercenews.com.au",
     "status": "unverified"
   },
   {
@@ -140,6 +140,17 @@
     "source": "Georgia Institute of Technology",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ2Q0UEJpZHRvZ0lRNmI4S1hhcWRSTjQ0bERaQUVNaTExSVpDRDNUMjJ4QUEzLWlIQndHVHNwWUxZTzRDLVhhYnFzQUVfeHo5eHF0OFRDYTZ3cmFCRnVfLUozOU4yV1p3MXE4bkFtTHI5ZmE3Vkw4MlhDQzk4Mjh4X3BRWVhqeU9Cdl9jcXBKTkNfem91RGx5Zm5QNFkyMi1zRTJfZzVrTkVXc1gzZkQtSG9OUUtILXFseVFHQy1Gcw?oc=5",
     "summary": "Kinaxis and AI4OPT at Georgia Tech Announce Co-Innovation Partnership to Advance Scalable AI in Supply Chain Orchestration Georgia Institute of Technology",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2025-04-02-1izzjz4",
+    "date": "2025-04-02",
+    "competitorId": "kinaxis",
+    "competitorName": "Kinaxis Maestro",
+    "title": "Kinexions 2025: Kinaxis Unveils Databricks Partnership",
+    "source": "Supply Chain Digital",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUTlTa0FIei1lWnhzZUV6Y3RSMzJHWHVoZXNzZy02TkFxdDBjbDZMNWM5MXpqejAtWUdFaU1EQVFxU0gzOGFWTWljU1JIaFFOMUt5ZkNfaWVhbUtSN2dUaWV4MTVEQ1FmODlxWHdnbjZ2cGYxYmZMeUNJRmpLQ2hrbmtfTTR2M1ZnTk9jMHVKU01lVGc?oc=5",
+    "summary": "Kinexions 2025: Kinaxis Unveils Databricks Partnership Supply Chain Digital",
     "status": "unverified"
   },
   {
@@ -286,6 +297,28 @@
     "status": "unverified"
   },
   {
+    "id": "lead-2023-06-26-19div2n",
+    "date": "2023-06-26",
+    "competitorId": "o9-solutions",
+    "competitorName": "o9 Digital Brain",
+    "title": "PwC India and o9 Solutions announce strategic partnership focused on supply chain transformation at scale",
+    "source": "MediaBrief",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTUdnb3FibGlDNG95eEhvWnhnZUtBM2NrbllsRUM4aVRZXzZmbmh3NExNWGsxTVhQeHlHYm9fbnBlTUwtRzhtN013ZnlKbVk0ZDg2X3ZpdGdScmNPb3NjUUE3WEdwZF91YUozUHhGYjRocnpaVmRFVlo3TzJNTzdPV19FM3gzRXFD?oc=5",
+    "summary": "PwC India and o9 Solutions announce strategic partnership focused on supply chain transformation at scale MediaBrief",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2023-06-06-19enbti",
+    "date": "2023-06-06",
+    "competitorId": "blue-yonder",
+    "competitorName": "Blue Yonder Luminate Planning",
+    "title": "onsemi Selects Blue Yonder to Digitally Transform Supply Chain Planning",
+    "source": "Business Wire",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZmxuSkJ0OVR0RWFGUTU5RFVOWXlhSGo3SGNsT2VFcGhTYnRsU1RhaTNxdDdtNG1sX0lobVV1Ym9ETmtmLXFKanN4SHlXUWhhUkxHVDlEY1NINnNJWnRmankwMjRHX3FrR2RxemppSzlFTXVad2w2WWpqeFo3U0dsb09zUjBGSGdYcXJVd2E5US1WUm9fa25ZS3hQdEFqQkRSS1BrYVdBWW1jTHNzak9zWm5zdHdYY3loTi1CYmxYaFdweUxBUUdr?oc=5",
+    "summary": "onsemi Selects Blue Yonder to Digitally Transform Supply Chain Planning Business Wire",
+    "status": "unverified"
+  },
+  {
     "id": "lead-2023-05-15-10spf6y",
     "date": "2023-05-15",
     "competitorId": "blue-yonder",
@@ -379,9 +412,9 @@
     "competitorId": "kinaxis",
     "competitorName": "Kinaxis Maestro",
     "title": "How Schneider Electric is adopting autonomous supply chain planning with Kinaxis",
-    "source": "Diginomica",
+    "source": "diginomica",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzR5akdCZnExaFhGbGFJZnZ4YmVkdUdZTmkwc2s1LXVZWXZiTU5hZnF2ZmItY0FxWlNEcGVlQnFIdU1iY2gwWlRMel9ITmdzSllnRjBPVWdqblN1Q2pfZzFZNWZKcjBQYV9yUk5XYjh0c2JxRnl4d3hqSWdDaHpVTW5yeFdSOVhtMTNUS09ubG1KUDJYVWtGemo4cw?oc=5",
-    "summary": "How Schneider Electric is adopting autonomous supply chain planning with Kinaxis Diginomica",
+    "summary": "How Schneider Electric is adopting autonomous supply chain planning with Kinaxis diginomica",
     "status": "unverified"
   },
   {
@@ -514,28 +547,6 @@
     "source": "Consumer Goods Technology",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuRjRPaDVEMnk4VWtsOGxua2ZyUlNETm01V2xwdzlKckpmcTlZT0dlNVFrUW5xcTBBamFrLW92X0xETUZIVmxkS3c2MXpKQnVsaEtESnFQbnZ2WXFTZGtCZWxnSW5mbFhiOWpSWkpCVUxoLWtNV1R3?oc=5",
     "summary": "Griffith Foods Rolls Out S&OP Tool Globally Consumer Goods Technology",
-    "status": "unverified"
-  },
-  {
-    "id": "lead-2017-02-02-1ju0297",
-    "date": "2017-02-02",
-    "competitorId": "kinaxis",
-    "competitorName": "Kinaxis Maestro",
-    "title": "Supply & Demand Chain Executive Selects Kinaxis Executive As A \"Pro To Know\"",
-    "source": "Supply Chain Market",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaTJTY2U5SEtXS3RGc0JrZi1SMUxiX1BzUk1HMXRybUlKaDRTaWJPbnRVQmhFQWpYT3E4MjBsNDBJUU1sdzlrcHpXWXVnWHNIYmkyQUhTci1ubDFRQmhzRWNuUDhINzd6YVdzYXVtNnlDakUyRHdhOWRQUTgwMzRGeC1oRHhkSzA?oc=5",
-    "summary": "Supply & Demand Chain Executive Selects Kinaxis Executive As A \"Pro To Know\" Supply Chain Market",
-    "status": "unverified"
-  },
-  {
-    "id": "lead-2016-07-14-13bizoo",
-    "date": "2016-07-14",
-    "competitorId": "kinaxis",
-    "competitorName": "Kinaxis Maestro",
-    "title": "Kinaxis Is a Celebrated Member of Great Supply Chain Partners",
-    "source": "Financial IT",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeTNPQkFnUHYyZEMxY1ZhMTNKOENCVHFOYXdDSjNHX3BtdjJJVnFQbVd1cFZQWEgyU1F6a2Nva2hKa1NWUF9fNnFCeVUtWTF6YVVpRlVDV0tEYzUzVVBQLVZEUFpVSEg2TWU1a0xlRVl0cU9zMFo1VHBZdEI5ZGRXZ096cExLc3VPazBLZ1k4LU1xdw?oc=5",
-    "summary": "Kinaxis Is a Celebrated Member of Great Supply Chain Partners Financial IT",
     "status": "unverified"
   }
 ]
